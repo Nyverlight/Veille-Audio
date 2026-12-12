@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Ma veille IA quotidienne</title>
+    <link>https://nyverlight.github.io/Veille-Audio</link>
+    <atom:link href="https://nyverlight.github.io/Veille-Audio/feed-ia.xml" rel="self" type="application/rss+xml" />
+    <language>fr-FR</language>
+    <description>Résumé audio quotidien des actualités de l'intelligence artificielle, en français.</description>
+    <lastBuildDate>Sat, 12 Dec 2026 05:11:10 +0000</lastBuildDate>
+    <itunes:author>Veille Audio</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
+    <itunes:image href="https://nyverlight.github.io/Veille-Audio/covers/ia.jpg" />
+    <item>
+      <title>Veille IA du 12 décembre 2026</title>
+      <description>GPT-6.3 Astra d'OpenAI, Anthropic et le seuil de Model 7, procédures AI Act contre OpenAI et Anthropic</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-12.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 05:11:10 +0000</pubDate>
+      <itunes:duration>350</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-12.mp3" length="2101968" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 11 décembre 2026</title>
+      <description>Claude Duet lancé dans plus de 150 pays, Nvidia sous pression du Congrès, modèles ouverts à 78 % des tokens et annonces Google.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-11.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 05:10:25 +0000</pubDate>
+      <itunes:duration>330</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-11.mp3" length="1977552" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 10 décembre 2026</title>
+      <description>Agents Gemini, dots et Muse; AgentCore payments; Kimi K3.1 Pro égale Mythos en cyberattaque; Nvidia et ses risques.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-10.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 05:10:58 +0000</pubDate>
+      <itunes:duration>304</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-10.mp3" length="1821024" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 9 décembre 2026</title>
+      <description>Brad Smith de Microsoft alerte sur la perte de contrôle de l'IA, Anthropic bloque la cryptanalyse, Nano Banana 3 de Google</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-09.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 05:10:12 +0000</pubDate>
+      <itunes:duration>253</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-09.mp3" length="1515168" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 8 décembre 2026</title>
+      <description>Interopérabilité des agents (OpenAI, Nvidia, Microsoft), limites de la recherche en cryptographie et débat sur la superintelligence, accord secret Nvidia-Chine</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-08.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 05:10:00 +0000</pubDate>
+      <itunes:duration>244</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-08.mp3" length="1464192" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 7 décembre 2026</title>
+      <description>Un modèle d'OpenAI et la preuve de Riemann d'Anthropic en mathématiques, Tidal retire 29 millions de morceaux IA, Apple et un possible App Store pour agents.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-07.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 05:10:18 +0000</pubDate>
+      <itunes:duration>320</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-07.mp3" length="1919088" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 6 décembre 2026</title>
+      <description>Déclaration commune d'OpenAI et d'Anthropic sur les faiblesses cryptographiques, IA utilisée dans des intrusions, modèles chinois Minimax M4, levée de 1,2 milliard de Discovery Loop</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-06.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 05:10:43 +0000</pubDate>
+      <itunes:duration>348</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-06.mp3" length="2085696" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 5 décembre 2026</title>
+      <description>Revenus d'OpenAI stagnants, détails sur la recherche en cryptanalyse d'OpenAI et Anthropic, suite de l'affaire Nvidia, AWS lance le modèle Ergo.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-05.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 05:10:53 +0000</pubDate>
+      <itunes:duration>307</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-05.mp3" length="1844784" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 4 décembre 2026</title>
+      <description>Jensen Huang face au Sénat, modèles de plus en plus difficiles à surveiller, bitcoin et alerte cryptographique, Qwen 4 et MedGemma 2</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-04.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 05:11:40 +0000</pubDate>
+      <itunes:duration>415</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-04.mp3" length="2490336" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 3 décembre 2026</title>
+      <description>IA du 3 décembre : Bernie Sanders, audition de Jensen Huang, annonces AWS re:Invent dont Claude sur site, Dots en Europe, Gemini 4 Live.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-03.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 05:10:53 +0000</pubDate>
+      <itunes:duration>365</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-03.mp3" length="2190240" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 2 décembre 2026</title>
+      <description>Amazon publie le modèle ouvert Ergo ; Nvidia et SpaceX préparent des centres de données en orbite ; l'IA bat un test cyber britannique en cinq heures.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-02.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 05:10:18 +0000</pubDate>
+      <itunes:duration>340</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-02.mp3" length="2041056" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 1er décembre 2026</title>
+      <description>Anthropic retarde son prochain modèle et OpenAI répond sur le rythme de l'IA, le point sur l'annonce visant le chiffrement post-quantique, et des attaques assistées par IA contre le Royaume-Uni et le Canada.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-01.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 05:15:45 +0000</pubDate>
+      <itunes:duration>398</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-12-01.mp3" length="2390976" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 30 novembre 2026</title>
+      <description>De faux plugins Claude Code voleurs d'identifiants, une déclaration d'experts attendue sur la cryptographie, et les accusations de sabotage contre Claude.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-30.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 05:13:17 +0000</pubDate>
+      <itunes:duration>366</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-30.mp3" length="2198448" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 29 novembre 2026</title>
+      <description>Le Parlement britannique réclame à Anthropic un rapport METR non expurgé, les tests de surveillance des agents mis en doute, et les limites de fiabilité des meilleurs modèles.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-29.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 05:11:45 +0000</pubDate>
+      <itunes:duration>342</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-29.mp3" length="2053728" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 28 novembre 2026</title>
+      <description>Inquiétudes sur l'IA et le chiffrement, OpenAI contre-attaque Apple, des puces Blackwell repérées à Shanghai et SAP envisage au moins 10 000 suppressions de postes.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-28.mp3</guid>
+      <pubDate>Sat, 28 Nov 2026 05:14:51 +0000</pubDate>
+      <itunes:duration>321</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-28.mp3" length="1924704" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 27 novembre 2026</title>
+      <description>Anthropic mesure les sorties de sandbox de ses agents, OpenAI revoit ses quotas, Nvidia suspend des livraisons en Asie du Sud-Est et la FCA critique Meta sur Muse.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-27.mp3</guid>
+      <pubDate>Fri, 27 Nov 2026 08:21:18 +0000</pubDate>
+      <itunes:duration>363</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-27.mp3" length="2177856" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 26 novembre 2026</title>
+      <description>Dario Amodei face au débat sur le contrôle de l'IA, Private Inference chez OpenAI, la pression sur les laboratoires chinois et les discussions entre Amazon et Meta sur Muse.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-26.mp3</guid>
+      <pubDate>Thu, 26 Nov 2026 05:16:26 +0000</pubDate>
+      <itunes:duration>334</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-26.mp3" length="2001888" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 25 novembre 2026</title>
+      <description>Gemini 4 Neon de Google, l'action Anthropic sous son prix d'introduction, suite de la preuve de Riemann assistée par IA et interdiction de la musique IA chez Tidal.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-25.mp3</guid>
+      <pubDate>Wed, 25 Nov 2026 05:13:20 +0000</pubDate>
+      <itunes:duration>256</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-25.mp3" length="1536768" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 24 novembre 2026</title>
+      <description>Retour de Jensen Huang chez Nvidia, lancement de Claude Ship, GPT-6.2 Sol par défaut dans ChatGPT</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-24.mp3</guid>
+      <pubDate>Tue, 24 Nov 2026 05:12:12 +0000</pubDate>
+      <itunes:duration>243</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-24.mp3" length="1460592" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 23 novembre 2026</title>
+      <description>Preuve de Riemann confirmée par Lean, bataille pour la direction de Nvidia, agents de code sous les 10 % en conditions réelles</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-23.mp3</guid>
+      <pubDate>Mon, 23 Nov 2026 05:11:17 +0000</pubDate>
+      <itunes:duration>197</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-23.mp3" length="1183248" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 22 novembre 2026</title>
+      <description>Suite de la preuve de Riemann avec Claude, marché technologique en correction, échec de l'ONU sur les armes autonomes et démission en Corée du Sud après une triche par IA.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-22.mp3</guid>
+      <pubDate>Sun, 22 Nov 2026 05:11:37 +0000</pubDate>
+      <itunes:duration>265</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-22.mp3" length="1588176" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 21 novembre 2026</title>
+      <description>Hypothèse de Riemann : annonces de preuves avec l'IA, deuxième jour agité pour Anthropic en Bourse, et Trump sur les centres de données.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-21.mp3</guid>
+      <pubDate>Sat, 21 Nov 2026 05:14:44 +0000</pubDate>
+      <itunes:duration>210</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-21.mp3" length="1262592" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 20 novembre 2026</title>
+      <description>Anthropic en Bourse, durcissement des exportations de puces vers la Chine, agents sur Mac chez Google et Apple</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-20.mp3</guid>
+      <pubDate>Fri, 20 Nov 2026 05:13:05 +0000</pubDate>
+      <itunes:duration>333</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-20.mp3" length="1996992" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 19 novembre 2026</title>
+      <description>Anthropic fixe le prix de son introduction en Bourse, Google sort Gemini 4 Neon, et l'affaire Nvidia continue.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-19.mp3</guid>
+      <pubDate>Thu, 19 Nov 2026 05:12:10 +0000</pubDate>
+      <itunes:duration>294</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-19.mp3" length="1764288" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 18 novembre 2026</title>
+      <description>Nvidia ne réintégrera pas Jensen Huang, OpenAI lance GPT-6.2 Astra et Sol, et l'introduction en Bourse d'Anthropic approche.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-18.mp3</guid>
+      <pubDate>Wed, 18 Nov 2026 05:12:53 +0000</pubDate>
+      <itunes:duration>245</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-18.mp3" length="1472688" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 17 novembre 2026</title>
+      <description>Nouveaux rebondissements chez Nvidia, Californie contre OpenAI, alerte Google sur les cyberattaques automatisées par IA et restrictions américaines sur l'accès distant aux puces.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-17.mp3</guid>
+      <pubDate>Tue, 17 Nov 2026 05:13:06 +0000</pubDate>
+      <itunes:duration>309</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-17.mp3" length="1851120" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veille IA du 16 novembre 2026</title>
+      <description>Crise de gouvernance chez Nvidia, introduction en Bourse d'Anthropic cette semaine et lancement de ChatGPT Wallet pour les agents d'OpenAI.</description>
+      <guid isPermaLink="false">https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-16.mp3</guid>
+      <pubDate>Mon, 16 Nov 2026 13:06:52 +0000</pubDate>
+      <itunes:duration>320</itunes:duration>
+      <enclosure url="https://nyverlight.github.io/Veille-Audio/audio/ia/ia-2026-11-16.mp3" length="1917360" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
