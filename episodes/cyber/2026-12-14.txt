@@ -1,0 +1,19 @@
+Bonjour et bienvenue dans votre veille cybersécurité du lundi 14 décembre 2026. Au programme, huit sujets : les cyberattaques contre Woolworths en Australie, trois ministères français piratés en une semaine, une campagne d'espionnage chinoise au Tibet, l'AgentBaiting qui piège les agents d'IA, une base de 115 millions de visages exposée, le coût des rançongiciels dans la santé, le retrait de Cloudflare en Belgique, et un honeypot contre les intrusions pilotées par l'IA.
+
+On commence par l'Australie. Selon The Register, la chaîne de supermarchés Woolworths recourt à des procédures manuelles pour continuer à approvisionner ses magasins en nourriture, après des cyberattaques. Les éléments dont nous disposons ne donnent pas plus de détails sur la nature des attaques. À suivre dans les prochains jours.
+
+Deuxième sujet, la France. Selon 01net, trois ministères ont été touchés en une semaine. D'abord, une plateforme utilisée par les ministères de la Santé et du Travail a été compromise. Ensuite, le système informatique de la direction générale du Trésor, à Bercy, a été piraté. ZATAZ précise que Bercy a suspendu ses services informatiques. Aucun vol de données n'est confirmé à ce stade, et rien ne permet pour l'instant de relier ces attaques entre elles.
+
+Troisième sujet, l'espionnage. D'après The Hacker News, un acteur lié à la Chine, que Volexity suit sous le nom de StormBamboo, utilise comme appât les inondations d'août 2026 entre le Népal et le Tibet. Des courriels de spear-phishing visent des organisations tibétaines, plus de deux cents cibles, pour installer l'implant Sliver. Pour les organisations de la société civile tibétaine et leurs partenaires, la vigilance sur les pièces jointes à thème humanitaire s'impose.
+
+Quatrième sujet, une technique inédite baptisée AgentBaiting. Selon Numerama, plus de huit cents faux dépôts GitHub se font passer pour des outils destinés aux agents d'IA. Le but : que les assistants qui cherchent des compétences à la place des développeurs recommandent eux-mêmes un logiciel malveillant. La cible n'est donc plus seulement l'humain, mais l'agent qui choisit les outils. Cela renforce l'intérêt de valider les sources que vos agents ont le droit d'utiliser.
+
+Cinquième sujet, la vie privée. D'après 01net, des chercheurs ont découvert une base de données de quelque 115 millions d'empreintes faciales, accessible à tous sans aucune protection. Elle appartenait à un moteur de recherche par reconnaissance faciale, qui collectait des visages sur des photos publiées sur Instagram, Facebook ou LinkedIn.
+
+Sixième sujet, la santé. Selon Help Net Security, qui s'appuie sur le rapport Sophos sur les rançongiciels dans la santé en 2026, la rançon médiane payée par les établissements atteint un million et demi de dollars. Les identifiants compromis sont la première cause technique, avec trente-deux pour cent des incidents, et les vecteurs liés à l'identité, comme le courriel malveillant, l'hameçonnage ou la force brute, sont à l'origine de soixante-dix-sept pour cent des attaques.
+
+Septième sujet, le DNS. Selon BleepingComputer, Cloudflare va retirer son résolveur public 1.1.1.1 de Belgique le 2 janvier 2027, à la suite d'une décision de justice qui l'oblige à bloquer l'accès à des sites portant atteinte au droit d'auteur. Si vos équipes en Belgique utilisent ce résolveur, prévoyez une alternative.
+
+Pour finir, un point sur la défense. Le SANS Internet Storm Center présente ArtexPot, un honeypot de déception défensive. L'idée : face à des intrusions orchestrées par l'IA, où reconnaissance, exploitation et décisions suivantes sont coordonnées avec peu d'intervention humaine, il faut observer et perturber ces séquences adaptatives avant qu'elles n'atteignent les systèmes de production.
+
+Voilà pour cette édition. Bonne semaine, et à demain.
