@@ -1,0 +1,29 @@
+Bonjour et bienvenue dans votre veille cybersécurité du lundi 28 décembre 2026. Au programme, quatre sujets : des vulnérabilités activement exploitées ou à fort risque, une série d'incidents chez des opérateurs et des plateformes, des questions autour de l'intelligence artificielle, et un point sur le suivi des agents.
+
+On commence par les vulnérabilités. La plus urgente concerne PaperCut NG et MF. Selon SecurityWeek, des failles zero-day y sont exploitées dans des attaques assistées par intelligence artificielle. L'éditeur recommande de déconnecter les serveurs d'internet jusqu'à la publication des correctifs, prévue aujourd'hui, le 28 décembre. Si vous gérez des serveurs d'impression PaperCut, c'est le moment de vérifier leur exposition.
+
+Deuxième alerte, HaloPSA. D'après The Hacker News, une chaîne d'exploitation sans authentification, avec du code de preuve de concept fonctionnel, a été publiée hier. Elle permet d'exécuter du code sur les serveurs de cette plateforme de gestion de services utilisée par les prestataires informatiques. Halo a mis hors ligne l'ensemble de sa plateforme hébergée. Pour les clients qui l'hébergent eux-mêmes, la prudence s'impose.
+
+Dans la même famille, toujours selon The Hacker News, une faille critique dans Apache ActiveMQ Classic permet une exécution de code à distance sans authentification, sur les installations qui laissent un connecteur WebSocket actif et accessible. Les versions corrigées sont la 5.19.13 et la 6.4.1. Autre faille critique, dans l'outil de supervision réseau Cacti : un attaquant sans identifiants peut créer un compte administrateur permanent, mais seulement quand nginx transmet les requêtes à PHP-FPM sans vérifier que le fichier demandé existe. Les versions 1.2.0 à 1.2.31 sont concernées.
+
+Côté exploits qui circulent, IT-Connect signale que des exploits sont en circulation pour authentik, avec la référence CVE-2026-160086, qui permet d'accéder à une application protégée sans compte. Le correctif date de novembre : vérifiez qu'il est bien installé. IT-Connect évoque aussi MongoDB Ops Manager, avec la référence CVE-2026-155101, une faille critique qui permet de changer le mot de passe de l'administrateur. Enfin, selon The Hacker News, Vim est touché par la CVE-2026-160591, notée 8,5 : ouvrir un fichier texte piégé peut exécuter des commandes, même avec le réglage strict des modelines. Le correctif est le patch 9.2.1608. Et d'après le SANS Internet Storm Center, Wireshark 5.0.1 corrige dix-sept vulnérabilités.
+
+Deuxième sujet, les incidents. On parlait de Vodafone hier : d'après BleepingComputer, moins de vingt-cinq mille clients britanniques seraient concernés, avec des données personnelles, des coordonnées bancaires et des numéros de carte partiels potentiellement exposés. Selon SecurityWeek, Vodafone précise que son activité numérique a été touchée et que les clients concernés ont été prévenus par courriel, l'entreprise parlant d'informations limitées.
+
+Autre opérateur, Rogers au Canada. Selon BleepingComputer et SecurityWeek, des pirates ont accédé à un système interne contenant des données de clients internet et télévision dans trois provinces. SecurityWeek précise qu'il s'agit de la seconde fuite de données déclarée par Rogers cette année.
+
+Côté éducation, SecurityWeek rapporte qu'une compromission chez Blackboard a provoqué une panne mondiale de sa plateforme d'apprentissage, y compris son cloud dédié au gouvernement américain, avec des clients touchés dans les Amériques, en Europe, au Moyen-Orient, en Afrique et en Asie-Pacifique.
+
+En France, un mot sur l'Antai : selon 01net, le paiement en ligne des amendes est suspendu depuis le 24 décembre, et l'agence soupçonne une cyberattaque. C'est un sujet que l'on suit depuis quelques jours.
+
+Autre incident, selon 01net : un pirate s'est introduit chez l'organisme qui propose un outil de suivi des erreurs de sites web, a copié l'annuaire de ses comptes, et tous les mots de passe ont été réinitialisés. Si vous utilisez ce type de service, changez vos mots de passe et vos clés associées.
+
+Troisième sujet, l'intelligence artificielle. D'après The Hacker News, un intrus a accédé à un nombre limité de bacs à sable Vibe de Mistral AI début novembre. Ces espaces de travail temporaires peuvent contenir du code source issu de dépôts GitHub ou des fichiers téléversés. Mistral a prévenu les clients concernés par courriel, mais l'exposition éventuelle du code et des secrets n'est pas tranchée à ce stade.
+
+Autre histoire, selon Numerama : un ingénieur d'Anthropic reconnaît qu'un module chiffré intégré à Claude Desktop pouvait relever des informations sur l'ordinateur de certains utilisateurs. Anthropic explique avoir voulu repérer les fermes de comptes et les revendeurs d'accès, parle d'un test, et dit avoir mis fin à l'expérience. Pour les équipes sécurité, c'est un rappel : les applications de bureau d'IA méritent le même examen que n'importe quel logiciel installé sur les postes.
+
+Dernier sujet, la gouvernance des agents. Selon Help Net Security, une enquête de la société d'identité Ory montre que les organisations qui donnent à leurs agents d'intelligence artificielle les mêmes permissions que leurs collègues humains, ou davantage, ont plus de deux fois plus de chances de déclarer l'absence d'au moins un contrôle nécessaire pour tracer et arrêter ces agents. Parmi elles, cinquante et un pour cent répondent non à au moins une des cinq capacités de sécurité testées.
+
+Enfin, pour les équipes cloud, Help Net Security présente pathbreak-audit, un outil libre qui repère les rôles et utilisateurs AWS dont les permissions permettent de s'octroyer des droits d'administrateur, classe chaque risque par gravité et propose la correction au moindre privilège.
+
+Voilà pour aujourd'hui. Bonne journée, et à demain.
